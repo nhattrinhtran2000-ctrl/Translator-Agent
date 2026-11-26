@@ -1,0 +1,195 @@
+﻿en,vi,category,abbreviation,keep_english,status,source,notes
+ambient cistern,bể quanh,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+aneurysm,túi phình,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")","chưa có trong glossary; dùng thống nhất trong phần này, chờ bác sĩ quyết định (T1)"
+aneurysm base,đáy rộng túi phình,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận ('base' so với 'đáy' của fundus)
+aneurysm dome,vòm túi phình,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+aneurysm fundus,đáy túi phình,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+aneurysm trapping,cô lập túi phình,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",mục 'trapping' đã duyệt ('cô lập đoạn mạch bị tổn thương') là theo ngữ cảnh CCF
+angioarchitecture,cấu trúc mạch máu (angioarchitecture),,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+angiography,chụp mạch máu,imaging,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+angular vein,tĩnh mạch góc,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+anterior choroidal artery,động mạch mạch mạc trước,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+anterior clinoid process,mỏm yên trước,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: đã dùng thống nhất 'mỏm yên' cho clinoid; cần bác sĩ xác nhận
+anterior clinoidectomy,cắt mỏm yên trước,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+arteriovenous fistula,dò động-tĩnh mạch,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+arteriovenous shunt,shunt động-tĩnh mạch,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+ascending pharyngeal artery,động mạch hầu lên,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+back-bleeding,chảy máu ngược,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+balloon remodeling,kỹ thuật tái tạo bằng bóng (balloon remodeling),,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",giữ tiếng Anh trong ngoặc
+basilar plexus,đám rối nền,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+basiocciput,phần nền xương chẩm,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+bipolar cautery,đốt điện lưỡng cực,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+bipolar forceps,kẹp lưỡng cực,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+booster clip,clip tăng cường,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+brain retraction,vén não,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+brain transgression,xâm phạm nhu mô não,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+bridging vein,tĩnh mạch cầu,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+bruit,tiếng thổi,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+callosal cistern,bể thể chai,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")","nguồn in 'collosal' trong chú thích Hình 2.1, có vẻ lỗi chính tả của 'callosal'"
+callosomarginal artery,động mạch viền chai,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+capsular artery of McConnell,động mạch bao của McConnell,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+carotid compression,ép động mạch cảnh,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+carotid-cavernous fistula,dò động mạch cảnh-xoang hang,disease,CCF,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+carotid-oculomotor triangle,tam giác cảnh-vận nhãn,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+cavernous sinus,xoang hang,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+chemosis,phù kết mạc,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+circular sinus,xoang vòng,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+clip appliers,kìm đặt clip,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+clival venous plexus,đám rối tĩnh mạch ở clivus,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+clivus,clivus,anatomy,,1,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+cognitive response,đáp ứng nhận thức,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+coil,coil,device,,1,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+coil compaction,coil bị nén chặt,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+common carotid artery,động mạch cảnh chung,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+computed tomography,chụp cắt lớp vi tính,imaging,CT,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+constellation of signs and symptoms,tập hợp các dấu hiệu và triệu chứng,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+counterclipping,kẹp đối hướng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+countertraction,lực kéo đối kháng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+covered stent,stent phủ,device,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+cranial nerve,dây thần kinh sọ,anatomy,CN,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+crural cistern,bể trụ,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+cutdown,bộc lộ phẫu thuật (cutdown),,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+dense packing,nhồi coil dày đặc,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+detachable balloon,bóng tháo rời,device,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+detachable coil,coil tháo rời,device,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+diplopia,song thị,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+direct carotid-cavernous fistula,dò động mạch cảnh-xoang hang trực tiếp,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+distal control,kiểm soát đầu xa,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+distal-proximal control,kiểm soát xa-gần,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+dog-ear remnant,phần tồn dư 'tai chó' (dog-ear),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+dolichoectatic,giãn dài ngoằn ngoèo (dolichoectatic),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+dorsum sella,lưng yên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+dual antiplatelet therapy,liệu pháp kháng tiểu cầu kép,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+dural arteriovenous fistula,dò động-tĩnh mạch màng cứng,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+dural CCF,CCF màng cứng,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",= dò động-tĩnh mạch màng cứng vùng xoang hang
+embolization,thuyên tắc mạch,procedure,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+endoleak,rò nội mạch (endoleak),,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+endovascular,nội mạch,procedure,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+epidural space,khoang ngoài màng cứng,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+epistaxis,chảy máu mũi,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+exophthalmos,lồi mắt,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+external carotid artery,động mạch cảnh ngoài,anatomy,ECA,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+falciform ligament,dây chằng liềm,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+far lateral approach,đường mổ xa bên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+fenestrated clip,clip có cửa sổ,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+fenestration tube,ống cửa sổ,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+final dissection,phẫu tích hoàn tất,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+first-line therapy,liệu pháp đầu tay,,,0,approved,"pending queue, ch457 | user chose 'đầu tay' 2026-11-26",
+fistula,dò,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+fistulous nidus,nidus dò,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",giữ 'nidus'
+flow diversion,chuyển dòng,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",kỹ thuật dùng stent chuyển dòng
+flow diverter,stent chuyển dòng,device,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+foramen ovale,lỗ bầu dục,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+Gamma Knife,Gamma Knife,device,,1,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+groin sheath,ống vỏ (sheath) ở bẹn,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+gyrus rectus,hồi thẳng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+heel to heel,gót đối gót,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ tiếng Anh trong ngoặc
+Huber's maneuver,nghiệm pháp Huber,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+hydrogel-coated coil,coil phủ hydrogel,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+hypothenar eminence,mô út,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+hypothermic circulatory arrest,ngừng tuần hoàn hạ thân nhiệt,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+iatrogenic injury,tổn thương do can thiệp y khoa,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+ICG videoangiography,chụp video mạch máu bằng ICG,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+indirect carotid-cavernous fistula,dò động mạch cảnh-xoang hang gián tiếp,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+indocyanine green videography,chụp video huỳnh quang bằng indocyanine green,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+inferior ophthalmic vein,tĩnh mạch mắt dưới,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+inferior petrosal sinus,xoang đá dưới,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+inferior sagittal sinus,xoang dọc dưới,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+inferolateral trunk,thân dưới bên,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",đã dùng trong chú thích hình
+intercavernous sinus,xoang gian hang,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+internal carotid artery,động mạch cảnh trong,anatomy,ICA,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+internal maxillary artery,động mạch hàm trong,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+interpeduncular cistern,bể gian cuống,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+intersecting clip,clip giao nhau,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+intracranial hemorrhage,xuất huyết nội sọ,disease,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+intraocular pressure,nhãn áp,physiology,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+intraoperative rupture,vỡ trong mổ,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+lamina terminalis cistern,bể lá tận cùng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+lateral sellar compartment,khoang bên hố yên,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+lenticulostriate arteries,động mạch đậu-vân,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+liquid embolic agent,chất gây thuyên tắc dạng lỏng,device,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+lumbar drain,dẫn lưu thắt lưng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+magnetic resonance imaging,chụp cộng hưởng từ,imaging,MRI,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+Mayfield head holder,khung cố định đầu Mayfield,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+Mehringer-Hieshima maneuver,nghiệm pháp Mehringer-Hieshima,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+membrane of Liliequist,màng Liliequist,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+meningohypophyseal trunk,thân màng não-tuyến yên,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+microcatheter,vi ống thông,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+microretraction,vi vén,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+microscissors,kéo vi phẫu,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+middle meningeal vein,tĩnh mạch màng não giữa,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+motor evoked potential,điện thế gợi vận động,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+mouthpiece,bộ điều khiển bằng miệng (mouthpiece),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+n-butyl cyanoacrylate,n-butyl cyanoacrylate,,,1,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",giữ nguyên tên hoạt chất
+neuromeningeal trunk,thân thần kinh-màng não,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+neurophysiologic monitoring,theo dõi sinh lý thần kinh,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+nondetachable balloon,bóng không tháo rời,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",đối ứng với 'bóng tháo rời' (detachable balloon)
+occipital sinus,xoang chẩm,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+Onyx,Onyx,device,,1,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+operating microscope,kính vi phẫu,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",tên chương 'Under the Microscope' dịch 'Dưới kính hiển vi'
+ophthalmoplegia,liệt vận nhãn,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+ovalization,bầu dục hóa (ovalization),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")","CẦN QUYẾT: cần bác sĩ xác nhận. Công thức trong nguồn ghi (W × π)/2 = 1.5 × W, trong khi π/2 ≈ 1,57; giữ nguyên số của nguồn"
+overlapping clip,clip gối chồng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+overstacking,xếp chồng bên trên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ tiếng Anh ở lần nhắc đầu
+paraclinoid,cạnh mỏm yên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+parent artery,động mạch mẹ,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+particle embolization,thuyên tắc mạch bằng các hạt,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+perforating artery,động mạch xuyên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+perforator infarct,nhồi máu do động mạch xuyên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+persistent aneurysm filling,túi phình còn đổ đầy tồn tại,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+pitch,góc chúc ngóc (pitch),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+post-clipping inspection,kiểm tra sau kẹp,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",tên chương 7 'Inspection' dịch 'Kiểm tra sau kẹp'; có thể đổi thành 'Kiểm tra'
+posterior inferior cerebellar artery,động mạch tiểu não sau dưới,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+posterior pars orbitalis,phần ổ mắt phía sau (pars orbitalis),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+pressors,thuốc vận mạch,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+proptosis,lồi mắt,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+proximal control,kiểm soát đầu gần,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+proximal-proximal control,kiểm soát gần-gần,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+pterional approach,đường mổ pterional,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: giữ 'pterional'; cần bác sĩ xác nhận
+pterygoid plexus,đám rối chân bướm,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+radiosurgery,xạ phẫu,procedure,,0,approved,approved by user as used in ch457 translation 2026-11-26,
+recurrent artery of Heubner,động mạch quặt ngược Heubner,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+retrograde cortical venous drainage,dẫn lưu tĩnh mạch vỏ não ngược dòng,physiology,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+roll,góc xoay (roll),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+second-line therapy,liệu pháp hàng thứ hai,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+sigmoid sinus,xoang sigma,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+sluggish drainage,dẫn lưu chậm,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+somatosensory evoked potential,điện thế gợi cảm giác thân thể,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+sphenoparietal sinus,xoang bướm đỉnh,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+spreading dissection,phẫu tích tách rộng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+stacked clip,clip xếp chồng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+stereotactic guidance,hướng dẫn định vị lập thể,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+straight sinus,xoang thẳng,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+subarachnoid hemorrhage,xuất huyết dưới nhện,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+suction decompression,giải áp bằng hút,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+superficial middle cerebral vein,tĩnh mạch não giữa nông,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+superior hypophyseal artery,động mạch tuyến yên trên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+superior ophthalmic vein,tĩnh mạch mắt trên,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+superior petrosal sinus,xoang đá trên,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+superior sagittal sinus,xoang dọc trên,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+supraclinoid,trên mỏm yên,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+sylvian cistern,bể Sylvian,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+tandem clipping,kẹp nối tiếp (tandem),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+technical response,đáp ứng kỹ thuật,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+temporary clip,clip tạm thời,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ 'clip'
+tentative clip,clip thăm dò (tentative clip),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận; có thể là 'clip tạm đặt'
+tentorial branch,nhánh lều,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+thrombectomy,lấy huyết khối,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+toe to heel,mũi nối gót,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ tiếng Anh trong ngoặc
+toe to toe,mũi đối mũi,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ tiếng Anh trong ngoặc
+transarterial,qua đường động mạch,procedure,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+transsphenoidal surgery,phẫu thuật qua xoang bướm,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",thường dùng 'phẫu thuật qua đường xoang bướm'
+transsylvian-pretemporal approach,đường mổ qua khe Sylvian-trước thái dương,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+transvenous,qua đường tĩnh mạch,procedure,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+transverse sinus,xoang ngang,anatomy,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+trapping,cô lập đoạn mạch bị tổn thương,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+treatment algorithm,thuật toán điều trị,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+trigeminal neuralgia,đau dây thần kinh sinh ba,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",
+true CCF,CCF thực sự,,,0,approved,"pending queue, ch457 | approved on user instruction 2026-11-26",đồng nghĩa CCF trực tiếp trong văn bản gốc
+uncus,móc hải mã (uncus),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",
+understacking,xếp chồng bên dưới,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",giữ tiếng Anh ở lần nhắc đầu
+unsubtracted image,hình không trừ nền,,,0,approved,"pending queue, ch457 | approved by user as used in ch457 translation 2026-11-26",
+venous drainage,dẫn lưu tĩnh mạch,physiology,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+visceral response,phản ứng bản năng,,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận
+visual acuity,thị lực,sign,,0,approved,Claude proposal 2026-11-25 (prototype); needs clinician approval | approved on user instruction 2026-11-26,
+yaw,góc hướng (yaw),,,0,approved,"pending queue, seven-aneurysms-s1 2026-11-26 | approved on user instruction 2026-11-26 (bulk: ""Duyệt cả 93 mục"")",CẦN QUYẾT: cần bác sĩ xác nhận

@@ -1,0 +1,8 @@
+{
+  "name": "neurosurgery-translation-agent",
+  "version": "0.1.0",
+  "repository": "https://github.com/nhattrinhtran2000-ctrl/Translator-Agent",
+  "description": "English->Vietnamese neurosurgery textbook translation: figure-preserving, glossary-controlled, resumable.",
+  "skills": "./skills",
+  "agents": "./agents"
+}

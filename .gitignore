@@ -1,0 +1,47 @@
+# ALLOWLIST: everything is ignored unless listed below. The working folder holds copyrighted books and
+# material derived from them (PDFs, extracted text and figures, translations, translation memory, backups).
+# None of it may be committed.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/CLAUDE.md
+!/README.md
+!/pyproject.toml
+!/uv.lock
+!/.claude-plugin/
+!/agents/
+!/docs/
+!/glossary/
+!/scripts/
+!/skills/
+!/splits/
+!/src/
+!/tests/
+
+# glossary: only the term list, not the working queues
+/glossary/*
+!/glossary/neurosurgery_en_vi.csv
+
+# split specs (page ranges only), never the chapter PDFs
+/splits/*
+!/splits/*.split-spec.json
+
+# these quote the source books or show their figures
+/docs/completion-evidence/
+/docs/COMPLETION-answer-key.json
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# safety net, wherever such a file appears
+*.pdf
+*.docx
+*.sqlite
+*.png
+*.jpg
+*.jpeg
+.env

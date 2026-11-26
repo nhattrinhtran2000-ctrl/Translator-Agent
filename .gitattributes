@@ -1,0 +1,2 @@
+# Keep the bytes exactly as they are on disk (documents cite file hashes; the glossary CSV has a BOM).
+* -text
