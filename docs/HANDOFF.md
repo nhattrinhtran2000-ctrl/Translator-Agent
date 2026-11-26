@@ -3,6 +3,12 @@
 Cập nhật: 2026-11-26. **File này mô tả mã hiện tại.** Nếu tài liệu khác mâu thuẫn với file này thì kiểm tra lại mã (xem mục 10).
 Người dùng viết tiếng Việt: trả lời tiếng Việt, giữ nguyên tên lệnh và file.
 
+## Kho GitHub (2026-11-26)
+
+- Dự án nay là git repo (nhánh `main`), remote `origin`: https://github.com/nhattrinhtran2000-ctrl/Translator-Agent. Kho **công khai**.
+- `.gitignore` dùng danh sách cho phép. **Không đưa lên** sách PDF, `books/`, `backups/`, `memory/`, chữ, hình hay bản dịch từ sách, `docs/COMPLETION-answer-key.json`, `docs/completion-evidence/`. Không dùng `git add -f`.
+- Danh tính commit đặt riêng cho kho này, dùng email noreply của GitHub. Chỉ commit và push khi người dùng yêu cầu.
+
 ## Cập nhật: tách chương và bước kiểm trích xuất (2026-11-26, phiên sau Phase 3)
 
 **Mục này thay thế mọi chỗ mâu thuẫn ở các mục bên dưới.** Kết quả theo từng tiêu chí: `COMPLETION-REPORT.md`
